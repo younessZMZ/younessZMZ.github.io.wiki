@@ -1,6 +1,7 @@
 # Deploy to Heroku
 ## 1. Create a GitHub repository:
 a. Go to GitHub (https://github.com/) and log in to your account.
+
 b. Click the "+" icon in the top-right corner and select "New repository".
 c. Name your repository (e.g., "resume-matcher-fastapi").
 d. Choose whether to make it public or private.
